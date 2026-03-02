@@ -1,0 +1,70 @@
+# ---------------------------
+# Python
+# ---------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env/
+.venv/
+env/
+
+# ---------------------------
+# Playwright
+# ---------------------------
+playwright-report/
+blob-report/
+trace.zip
+*.zip
+
+# ---------------------------
+# Pytest
+# ---------------------------
+.pytest_cache/
+.cache/
+htmlcov/
+coverage.xml
+*.cover
+
+# ---------------------------
+# Screenshots & Videos
+# ---------------------------
+screenshots/
+videos/
+traces/
+
+# ---------------------------
+# Auth / Private Files
+# ---------------------------
+auth/auth.json
+auth/*.json
+*.pem
+*.key
+*.crt
+
+# Environment variables
+.env
+.env.*
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+logs/
+
+# ---------------------------
+# IDE Files
+# ---------------------------
+.vscode/
+.idea/
+*.swp
+
+# ---------------------------
+# OS Files
+# ---------------------------
+.DS_Store
+Thumbs.db
